@@ -12,10 +12,10 @@
   "license": "ISC",
   "devDependencies": {
     "atob": "^2.1.2",
-    "ava": "^1.4.1",
+    "ava": "^6.4.1",
     "esm": "^3.2.22",
-    "webpack": "^4.29.6",
-    "webpack-cli": "^3.3.0"
+    "webpack": "^5.104.1",
+    "webpack-cli": "^6.0.1"
   },
   "ava": {
     "require": [
